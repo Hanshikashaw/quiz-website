@@ -1,0 +1,88 @@
+/* General body styling */
+body {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(to right, #f5f7fa, #c3cfe2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Quiz container */
+.quiz-container {
+  background-color: #ffffff;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  max-width: 600px;
+  width: 100%;
+}
+
+/* Question styling */
+.quiz-container h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Answer labels */
+.quiz-container label {
+  display: block;
+  background-color: #f0f4ff;
+  border-radius: 10px;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+/* Hover effect on answers */
+.quiz-container label:hover {
+  background-color: #d9e4ff;
+  border-color: #5a8dee;
+}
+
+/* Radio button styling */
+.quiz-container input[type="radio"] {
+  margin-right: 10px;
+}
+
+
+.button-container {
+  display: flex;
+  justify-content: center; /* centers buttons horizontally */
+  gap: 20px; /* space between buttons */
+  margin-top: 20px;
+}
+
+/* Buttons styling */
+.next-btn, .back-btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  background-color: #5a8dee;
+  color: #fff;
+  font-size: 16px;
+  margin: 10px 5px 0 0;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.next-btn:hover, .back-btn:hover {
+  background-color: #3f6fd1;
+}
+
+.next-btn:disabled, .back-btn:disabled {
+  background-color: #a0bff8;
+  cursor: not-allowed;
+}
+
+/* Quiz result styling */
+.quiz-container p {
+  font-size: 20px;
+  margin-top: 15px;
+  color: #333;
+  text-align: center;
+}
